@@ -1,26 +1,17 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root{--bg:#faf9f7;--ink:#14110f;--green:#06260f;--line:#e4e1dc;}
+@theme inline{--color-bg:var(--bg);--color-ink:var(--ink);--color-brand:var(--green);--color-line:var(--line);--font-sans:var(--font-sans-var);--font-serif:var(--font-serif-var);}
+body{background:var(--bg);color:var(--ink);font-family:var(--font-sans),system-ui,sans-serif}
+@layer components{
+.btn{display:inline-flex;white-space:nowrap;align-items:center;gap:.4rem;border-radius:.5rem;padding:.7rem 1.1rem;font-weight:600;font-size:.95rem;transition:all .15s}
+.btn-dark{background:var(--green);color:#fff}.btn-dark:hover{background:#0b3a1a}
+.btn-light{background:#fff;border:1px solid var(--line)}.btn-light:hover{background:#f3f1ed}
+.card{background:#fff;border:1px solid var(--line);border-radius:.9rem}
 }
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}
+h1,h2,h3{letter-spacing:-.02em}
+h1.font-serif,h2.font-serif{font-weight:300}
+body{letter-spacing:.01em;line-height:1.7}
+.marquee{mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);overflow:hidden}
+.marquee>div{display:flex;width:max-content;gap:4.5rem;animation:slide 30s linear infinite}
+@keyframes slide{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee>div{animation:none}}

@@ -1,0 +1,2 @@
+import Nav from "@/components/Nav"; import Footer from "@/components/Footer"; import { PageHero, Grid, CTA } from "@/components/Sections"; import { platform } from "@/lib/content";
+export default function P(){return <><Nav/><PageHero eyebrow="Platform" title="Measure, create, publish, prove" sub="Six connected modules that cover the whole answer-engine workflow."/><Grid items={platform} base="/platform"/><CTA/><Footer/></>}

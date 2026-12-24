@@ -1,0 +1,4 @@
+import Nav from "@/components/Nav"; import Footer from "@/components/Footer"; import { PageHero, CTA } from "@/components/Sections";
+const s=[["Discovery moved","Buyers ask an assistant and get one shortlist. Rankings alone no longer tell you if you are on it."],["Trust is earned per source","Engines lean on pages that are clear, current and corroborated elsewhere."],["Teams need a loop","Measure, create, publish and re-measure in one place, not five tools."]];
+export default function P(){return <><Nav/><PageHero eyebrow="Why ScaleScribe" title="Discovery changed. Your workflow should too." sub="The reasoning behind the product."/>
+<div className="mx-auto grid max-w-5xl gap-5 px-6 pb-24 md:grid-cols-3">{s.map(([t,d])=><div key={t} className="card p-7"><h3 className="font-serif text-2xl">{t}</h3><p className="mt-3 text-neutral-600">{d}</p></div>)}</div><CTA/><Footer/></>}

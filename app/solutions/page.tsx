@@ -1,0 +1,2 @@
+import Nav from "@/components/Nav"; import Footer from "@/components/Footer"; import { PageHero, Grid, CTA } from "@/components/Sections"; import { solutions } from "@/lib/content";
+export default function P(){return <><Nav/><PageHero eyebrow="Solutions" title="One platform, shaped to your team" sub="Pick the team that looks most like yours and see how ScaleScribe fits."/><Grid items={solutions} base="/solutions"/><CTA/><Footer/></>}

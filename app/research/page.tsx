@@ -1,0 +1,3 @@
+import Nav from "@/components/Nav"; import Footer from "@/components/Footer"; import { PageHero, CTA } from "@/components/Sections"; import { research } from "@/lib/content";
+export default function P(){return <><Nav/><PageHero eyebrow="Research" title="Evidence on how AI picks winners" sub="Studies we are preparing from platform data."/>
+<div className="mx-auto max-w-3xl space-y-4 px-6 pb-24">{research.map(r=><div key={r.title} className="card p-6"><div className="text-xs text-neutral-500">{r.date}</div><h3 className="font-serif text-2xl">{r.title}</h3><p className="mt-2 text-neutral-600">{r.blurb}</p></div>)}</div><CTA/><Footer/></>}
