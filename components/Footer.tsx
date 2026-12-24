@@ -1,7 +1,7 @@
 import Link from "next/link";
 const cols: Record<string,string[][]> = {
-  Company:[["Why ScaleScribe","/why-scalescribe"],["Pricing","/pricing"],["Research","/research"],["Contact","/contact"]],
-  Platform:[["Overview","/platform"],["Visibility tracking","/platform/visibility"],["Content agents","/platform/agents"],["Brand kits","/platform/brand-kits"],["Knowledge bases","/platform/knowledge-bases"],["Integrations","/platform/integrations"],["Reporting","/platform/reporting"]],
+  Company:[["Why ScaleScribe","/why-scalescribe"],["Pricing","/pricing"],["Guides","/research"]],
+  Platform:[["Overview","/platform"],["Visibility tracking","/platform/visibility"],["Content agents","/platform/agents"],["Brand kits","/platform/brand-kits"],["Knowledge base","/platform/knowledge-bases"]],
   Solutions:[["SEO teams","/solutions/seo-teams"],["Content teams","/solutions/content-teams"],["Brand marketing","/solutions/brand-marketing"],["Agencies","/solutions/agencies"],["Ecommerce","/solutions/ecommerce"],["B2B SaaS","/solutions/saas"]],
   Account:[["Sign in","/login"],["Sign up","/signup"],["Dashboard","/dashboard"]],
 };
